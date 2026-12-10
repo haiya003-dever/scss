@@ -1,0 +1,13 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+.like {
+  background-color: black;
+  color: white;
+}
+button {
+  width: 150px;
+  padding: 20px;
+  margin: 10px auto;
+}

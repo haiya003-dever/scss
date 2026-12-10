@@ -1,0 +1,18 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+:root {
+  --bg: lightblue;
+  --color: red;
+}
+section {
+  background-color: var(--bg);
+  text-align: center;
+  ul {
+    border: 1px solid var(--color);
+  }
+  p {
+    color: var(--color);
+  }
+}

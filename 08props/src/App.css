@@ -1,0 +1,43 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  word-break: keep-all;
+}
+#root {
+  width: 100%;
+  margin-top: 50px;
+}
+#root h2 {
+  text-align: Center;
+  margin: 50px 0px;
+}
+.product {
+  width: 100%;
+}
+h3 {
+  margin-bottom: 20px;
+}
+.list {
+  display: flex;
+  margin: 0px auto;
+  width: 100%;
+  gap: 20px;
+  justify-content: center;
+}
+p {
+  width: 300px;
+  /* border: 1px solid black; */
+  align-items: center;
+}
+.item {
+  border: 1px solid black;
+  padding: 20px;
+  border-radius: 30px;
+}
+img {
+  width: 200px;
+  height: 300px;
+  object-fit: cover;
+  margin-top: 20px;
+}
