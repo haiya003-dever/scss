@@ -5,7 +5,7 @@
 }
 h2 {
   text-align: Center;
-  margin-top: 20px;
+  /* margin-top: 20px; */
 }
 .btn {
   margin: 0px auto;
@@ -32,4 +32,48 @@ input {
   margin: 0px auto;
   text-align: center;
   display: flex;
+}
+.title {
+  display: flex;
+  align-items: center;
+  justify-content: Center;
+  margin-top: 20px;
+  gap: 5px;
+}
+#app {
+  height: 100%;
+}
+html,
+body {
+  position: relative;
+  height: 100%;
+}
+
+body {
+  background: #000;
+  font-family:
+    Helvetica Neue,
+    Helvetica,
+    Arial,
+    sans-serif;
+  font-size: 14px;
+  color: #fff;
+  margin: 0;
+  padding: 0;
+}
+
+.swiper {
+  width: 50%;
+  height: 100%;
+}
+
+.SwiperSlide {
+  text-align: center;
+  font-size: 18px;
+  /* background: #444; */
+
+  /* Center slide text vertically */
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }

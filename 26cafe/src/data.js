@@ -4,6 +4,7 @@ const products = [
     name: "아메리카노",
     price: 3500,
     category: "커피",
+
     img: "https://image.istarbucks.co.kr/upload/store/skuimg/2021/04/[94]_20210430103337157.jpg",
   },
   {

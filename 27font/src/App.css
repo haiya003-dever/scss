@@ -1,0 +1,6 @@
+img {
+  width: 100px;
+}
+div {
+  background: url("/img/favicon.svg") no-repeat center;
+}

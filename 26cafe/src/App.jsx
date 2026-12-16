@@ -1,7 +1,21 @@
-import { useState } from "react";
 import Menu from "./com/Menu";
 import "./App.css";
 import data from "./data";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faMugSaucer } from "@fortawesome/free-solid-svg-icons";
+
+import React, { useRef, useState } from "react";
+// Import Swiper React components
+import { Swiper, SwiperSlide } from "swiper/react";
+
+// Import Swiper styles
+import "swiper/css";
+import "swiper/css/pagination";
+import "swiper/css/navigation";
+
+// import required modules
+import { Autoplay, Pagination, Navigation } from "swiper/modules";
+
 // console.log(data);
 function App() {
   // const products = [
@@ -26,44 +40,71 @@ function App() {
     return item.name.includes(search);
   });
   return (
-    <div>
-      <h2>카페메뉴</h2>
-      <div className="btn">
-        <button
-          onClick={() => {
-            setList("전체");
+    <>
+      <div>
+        <div className="title">
+          <h2>카페메뉴</h2>
+          <FontAwesomeIcon icon={faMugSaucer} />
+        </div>
+        <div className="btn">
+          <button
+            onClick={() => {
+              setList("전체");
+            }}
+          >
+            전체
+          </button>
+          <button
+            onClick={() => {
+              setList("커피");
+            }}
+          >
+            커피
+          </button>
+          <button
+            onClick={() => {
+              setList("디저트");
+            }}
+          >
+            디저트
+          </button>
+        </div>
+        <input
+          value={search}
+          placeholder="메뉴를 입력하세요"
+          onChange={(e) => {
+            return setSearch(e.target.value);
           }}
-        >
-          전체
-        </button>
-        <button
-          onClick={() => {
-            setList("커피");
-          }}
-        >
-          커피
-        </button>
-        <button
-          onClick={() => {
-            setList("디저트");
-          }}
-        >
-          디저트
-        </button>
+        ></input>
+        {/* <div className="wrap">
+          {result.map((item) => {
+            return <Menu item={item} />;
+          })}
+        </div> */}
       </div>
-      <input
-        value={search}
-        placeholder="메뉴를 입력하세요"
-        onChange={(e) => {
-          return setSearch(e.target.value);
+      <Swiper
+        spaceBetween={30}
+        centeredSlides={true}
+        autoplay={{
+          delay: 2500,
+          disableOnInteraction: false,
         }}
-      ></input>
-      <div className="wrap">
+        pagination={{
+          clickable: true,
+        }}
+        navigation={true}
+        modules={[Autoplay, Pagination, Navigation]}
+        className="mySwiper"
+      >
         {result.map((item) => {
-          return <Menu item={item} />;
+          return (
+            <SwiperSlide>
+              <Menu item={item} />
+            </SwiperSlide>
+          );
         })}
-      </div>
-    </div>
+      </Swiper>
+    </>
   );
 }
 
