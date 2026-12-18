@@ -38,6 +38,7 @@ function App() {
   const [search, setSearch] = useState("");
   const location = useLocation();
   const isDetail = location.pathname.startsWith("/detail/");
+
   let items = [];
   if (list == "전체") {
     items = data;
@@ -53,25 +54,25 @@ function App() {
     <>
       <header>
         <h1>
-          <a href="/">
+          <Link to="/">
             <img src="/img/logo1.png"></img>
-          </a>
+          </Link>
         </h1>
         <ul className="gnb">
           <li>
-            <a href="/coffee">커피</a>
+            <Link to="/coffee">커피 </Link>
           </li>
           <li>
-            <a href="/dessert">디저트</a>
+            <Link to="/dessert">디저트 </Link>
           </li>
           <li>
-            <a href="#">소식</a>
+            <Link to="#">소식 </Link>
           </li>
           <li>
-            <a href="#">매장안내</a>
+            <Link to="#">매장안내 </Link>
           </li>
           <li>
-            <a href="#">창업안내</a>
+            <Link to="#">창업안내 </Link>
           </li>
         </ul>
       </header>
@@ -80,7 +81,7 @@ function App() {
         <>
           <div className="title">
             <h2>
-              <a href="/">COFFEE HOUSE</a>
+              <Link to="/">COFFEE HOUSE </Link>
             </h2>
           </div>
 
