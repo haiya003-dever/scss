@@ -13,7 +13,7 @@ function Logo() {
                     <img src={logo.img} />
                     <div className="txt3">
                       <p>{logo.name}</p>
-                      <p>{logo.price}원</p>
+                      <p>{logo.price}</p>
                     </div>
                   </div>
                 </Link>

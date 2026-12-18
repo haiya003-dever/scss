@@ -79,7 +79,9 @@ function App() {
       {!isDetail && (
         <>
           <div className="title">
-            <h2>COFFEE HOUSE</h2>
+            <h2>
+              <a href="/">COFFEE HOUSE</a>
+            </h2>
           </div>
 
           {/* <div className="btn">

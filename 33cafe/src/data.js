@@ -2,7 +2,7 @@ const products = [
   {
     id: 1,
     name: "아메리카노",
-    price: 3500,
+    price: `3500원`,
     category: "커피",
     desc: "깊고 진한 원두",
     img: "https://image.istarbucks.co.kr/upload/store/skuimg/2021/04/[94]_20210430103337157.jpg",
@@ -10,7 +10,7 @@ const products = [
   {
     id: 2,
     name: "카페라떼",
-    price: 5500,
+    price: `5500원`,
     category: "커피",
     desc: "부드러운 우유와 진한 원두",
     img: "https://dimg.donga.com/wps/NEWS/IMAGE/2022/05/24/113578792.1.jpg",
@@ -18,7 +18,7 @@ const products = [
   {
     id: 3,
     name: "초코케이크",
-    price: 2500,
+    price: `2500원`,
     category: "디저트",
     desc: "진하고 풍부한 초콜릿의 풍미",
 
@@ -27,7 +27,7 @@ const products = [
   {
     id: 4,
     name: "치즈케이크",
-    price: 3500,
+    price: `3500원`,
     category: "디저트",
     desc: "고소한 크림치즈와 부드러운 식감",
     img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQU_X6f6cJdLUEvvAy-3KMHheyYa1iv0Rv43Gs6X5WZjA&s=10",
@@ -35,7 +35,7 @@ const products = [
   {
     id: 5,
     name: "바닐라라떼",
-    price: 5000,
+    price: `5000원`,
     category: "커피",
     desc: "부드러운 우유와 향긋한 바닐라가 어우러진 달콤한 커피",
     img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7XKWOrfPg5cNGPk04oH90Zg8BQl0kPQCUaFtVap8nHg&s=10",
@@ -43,7 +43,7 @@ const products = [
   {
     id: 6,
     name: "카라멜마키아또",
-    price: 5500,
+    price: `5500원`,
     category: "커피",
     desc: "진한 에스프레소와 달콤한 카라멜의 풍부한 조화",
     img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTx1jC9r3jYIZiMHlu6T04sQuncpVNvkQludO5EQkTfhw&s=10",
@@ -51,7 +51,7 @@ const products = [
   {
     id: 7,
     name: "카페모카",
-    price: 5500,
+    price: `5500원`,
     category: "커피",
     desc: "쌉싸름한 에스프레소에 달콤한 초콜릿을 더한 커피",
     img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrHRE-0LDUOkXFUW_rl60AXC49x1lmrLOPIntAgUC6KA&s=10",
@@ -59,7 +59,7 @@ const products = [
   {
     id: 8,
     name: "콜드브루",
-    price: 4500,
+    price: `4500원`,
     category: "커피",
     desc: "차가운 물로 천천히 추출한 깔끔하고 깊은 풍미의 커피",
     img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-Q2qOt-zGR5kLVJDogJTQcBJ0FHdYAKeDnqHvjfoOaA&s=10",
@@ -67,7 +67,7 @@ const products = [
   {
     id: 9,
     name: "티라미수",
-    price: 6000,
+    price: `6000원`,
     category: "디저트",
     desc: "향긋한 커피와 부드러운 마스카포네 크림의 조화",
     img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQh0XvW5h-Yz8-1Pa2GE-s3MsQSWkZvTz4jPSz9rDQ7kw&s=10",
@@ -75,7 +75,7 @@ const products = [
   {
     id: 10,
     name: "딸기생크림케이크",
-    price: 6500,
+    price: `6500원`,
     category: "디저트",
     desc: "상큼한 딸기와 부드러운 생크림이 어우러진 케이크",
     img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyypHtaxBOsT4xnysImzLbNk4VO1_1fDyPQWkvwmMXXQ&s=10",
@@ -83,7 +83,7 @@ const products = [
   {
     id: 11,
     name: "버터크루아상",
-    price: 3500,
+    price: `3500원`,
     category: "디저트",
     desc: "겉은 바삭하고 속은 촉촉한 고소한 버터 풍미의 크루아상",
     img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEaZm1bWi8bfCwqq2tykDuMjHO3cV3BXGJxP9B44cYLw&s=10",
@@ -91,7 +91,7 @@ const products = [
   {
     id: 12,
     name: "초코머핀",
-    price: 4000,
+    price: `4000원`,
     category: "디저트",
     desc: "진한 초콜릿의 풍미와 촉촉한 식감이 매력적인 머핀",
     img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNxug9o3ZEn-VtMyrfEJGLyv5KW7ldX7HEiTTfCjKV5w&s=10",

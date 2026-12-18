@@ -14,7 +14,7 @@ function Detail() {
         <div className="txt">
           <div className="txt2">
             <h3>{item.name}</h3>
-            <p>{item.price}원</p>
+            <p>{item.price}</p>
           </div>
           <p>{item.desc}</p>
         </div>

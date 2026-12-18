@@ -16,7 +16,7 @@ function Dessert() {
                     <img src={dessert.img} />
                     <div className="txt3">
                       <p>{dessert.name}</p>
-                      <p>{dessert.price}원</p>
+                      <p>{dessert.price}</p>
                     </div>
                   </div>
                 </Link>

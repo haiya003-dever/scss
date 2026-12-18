@@ -1,15 +1,15 @@
 import { Link } from "react-router-dom";
 function Menu({ item }) {
   return (
-    <div className="menu">
-      <li>
+    <li className="menu">
+      <div>
         <Link to={`/detail/${item.id}`}>
           <img src={item.img} />
           <p>{item.name}</p>
           <p>{item.price}</p>
         </Link>
-      </li>
-    </div>
+      </div>
+    </li>
   );
 }
 export default Menu;

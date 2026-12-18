@@ -16,7 +16,7 @@ function Coffee() {
                     <img src={coffee.img} />
                     <div className="txt3">
                       <p>{coffee.name}</p>
-                      <p>{coffee.price}원</p>
+                      <p>{coffee.price}</p>
                     </div>
                   </div>
                 </Link>
