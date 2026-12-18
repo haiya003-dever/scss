@@ -1,23 +1,29 @@
+import data from "../data";
 import { Link } from "react-router-dom";
-function Coffee({ item }) {
-  const result = item.filter((coffee) => {
+function Coffee() {
+  const result = data.filter((coffee) => {
     return coffee.category == "커피";
   });
   return (
     <>
       <div className="wrap">
-        {result.map((coffee) => {
-          return (
-            <div className="menu">
-              <img src={coffee.img} />
-              <p>{coffee.name}</p>
-              <p>{coffee.price}</p>
-              <Link to={`/detail/${coffee.id}`} className="btn">
-                상세보기
-              </Link>
-            </div>
-          );
-        })}
+        <ul className="coffee">
+          {result.map((coffee) => {
+            return (
+              <li>
+                <Link to={`/detail/${coffee.id}`}>
+                  <div className="menu">
+                    <img src={coffee.img} />
+                    <div className="txt3">
+                      <p>{coffee.name}</p>
+                      <p>{coffee.price}원</p>
+                    </div>
+                  </div>
+                </Link>
+              </li>
+            );
+          })}
+        </ul>
       </div>
     </>
   );

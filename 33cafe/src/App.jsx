@@ -1,8 +1,12 @@
 import Menu from "./com/Menu";
-import "./App.css";
+
 import data from "./data";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faMugSaucer, faMugHot } from "@fortawesome/free-solid-svg-icons";
+import {
+  faMugSaucer,
+  faMugHot,
+  faCakeCandles,
+} from "@fortawesome/free-solid-svg-icons";
 import { Routes, Route, Link, useLocation } from "react-router-dom";
 import Logo from "./com/Logo";
 import Coffee from "./com/Coffee";
@@ -19,6 +23,7 @@ import "swiper/css/navigation";
 
 // import required modules
 import { Autoplay, Pagination, Navigation } from "swiper/modules";
+import "./App.css";
 
 // console.log(data);
 function App() {
@@ -46,78 +51,74 @@ function App() {
   });
   return (
     <>
-      <div>
-        <ul>
+      <header>
+        <h1>
+          <a href="/">
+            <img src="/img/logo1.png"></img>
+          </a>
+        </h1>
+        <ul className="gnb">
           <li>
-            <Link to="/">
-              <FontAwesomeIcon icon={faMugHot} />
-            </Link>
+            <a href="/coffee">커피</a>
           </li>
           <li>
-            <Link to="/coffee">커피</Link>
+            <a href="/dessert">디저트</a>
           </li>
           <li>
-            <Link to="/dessert">디저트</Link>
+            <a href="#">소식</a>
+          </li>
+          <li>
+            <a href="#">매장안내</a>
+          </li>
+          <li>
+            <a href="#">창업안내</a>
           </li>
         </ul>
+      </header>
 
-        <Routes>
-          <Route path="/" element={<Logo item={data} />}></Route>
-          <Route path="/coffee" element={<Coffee item={data} />}></Route>
-          <Route path="/dessert" element={<Dessert item={data} />}></Route>
-          <Route path="/detail/:id" element={<Detail />}></Route>
-        </Routes>
-        {!isDetail && (
-          <>
-            <div className="title">
-              <h2>카페메뉴</h2>
-              <FontAwesomeIcon icon={faMugSaucer} />
-            </div>
-
-            <div className="btn">
-              <button
-                onClick={() => {
-                  setList("전체");
-                }}
-              >
-                전체
-              </button>
-
-              <button
-                onClick={() => {
-                  setList("커피");
-                }}
-              >
-                커피
-              </button>
-
-              <button
-                onClick={() => {
-                  setList("디저트");
-                }}
-              >
-                디저트
-              </button>
-            </div>
-
-            <input
-              value={search}
-              placeholder="메뉴를 입력하세요"
-              onChange={(e) => {
-                setSearch(e.target.value);
-              }}
-            />
-          </>
-        )}
-        {/* {!isDetail && (
-          <div className="wrap">
-            {result.map((item) => {
-              return <Menu key={item.id} item={item} />;
-            })}
-          </div>
-        )} */}
-      </div>
       {!isDetail && (
+        <>
+          <div className="title">
+            <h2>COFFEE HOUSE</h2>
+          </div>
+
+          {/* <div className="btn">
+            <button
+              onClick={() => {
+                setList("전체");
+              }}
+            >
+              전체
+            </button>
+
+            <button
+              onClick={() => {
+                setList("커피");
+              }}
+            >
+              커피
+            </button>
+
+            <button
+              onClick={() => {
+                setList("디저트");
+              }}
+            >
+              디저트
+            </button>
+          </div> */}
+
+          <input
+            value={search}
+            placeholder="메뉴를 입력하세요"
+            onChange={(e) => {
+              setSearch(e.target.value);
+            }}
+          />
+        </>
+      )}
+
+      {/* {!isDetail && (
         <Swiper
           spaceBetween={30}
           centeredSlides={true}
@@ -131,16 +132,99 @@ function App() {
           navigation={true}
           modules={[Autoplay, Pagination, Navigation]}
           className="mySwiper"
-        >
+        ></Swiper>
+      )} */}
+      {!isDetail && search.trim() !== "" && (
+        <ul className="search">
           {result.map((item) => {
             return (
-              <SwiperSlide key={item.id}>
+              <>
                 <Menu item={item} />
-              </SwiperSlide>
+              </>
             );
           })}
-        </Swiper>
+        </ul>
       )}
+      <div>
+        <ul className="menuBtn">
+          <li>
+            <Link to="/">
+              <p>전체</p>
+            </Link>
+          </li>
+          <li>
+            <Link to="/coffee">
+              <FontAwesomeIcon icon={faMugHot} />
+            </Link>
+          </li>
+          <li>
+            <Link to="/dessert">
+              <FontAwesomeIcon icon={faCakeCandles} />
+            </Link>
+          </li>
+        </ul>
+
+        <Routes>
+          <Route path="/" element={<Logo />}></Route>
+          <Route path="/coffee" element={<Coffee />}></Route>
+          <Route path="/dessert" element={<Dessert />}></Route>
+          <Route path="/detail/:id" element={<Detail />}></Route>
+        </Routes>
+
+        {/* {!isDetail && (
+          <div className="wrap">
+            {result.map((item) => {
+              return <Menu key={item.id} item={item} />;
+            })}
+          </div>
+        )} */}
+      </div>
+
+      <Swiper
+        spaceBetween={30}
+        centeredSlides={true}
+        autoplay={{
+          delay: 2500,
+          disableOnInteraction: false,
+        }}
+        pagination={{
+          clickable: true,
+        }}
+        navigation={true}
+        modules={[Autoplay, Pagination, Navigation]}
+        className="mySwiper"
+      >
+        <SwiperSlide>
+          <img src="/img/1.PNG"></img>
+        </SwiperSlide>
+        <SwiperSlide>
+          <img src="/img/2.PNG"></img>
+        </SwiperSlide>
+        <SwiperSlide>
+          <img src="/img/3.PNG"></img>
+        </SwiperSlide>
+        <SwiperSlide>
+          <img src="/img/4.PNG"></img>
+        </SwiperSlide>
+        <SwiperSlide>
+          <img src="/img/5.PNG"></img>
+        </SwiperSlide>
+        <SwiperSlide>
+          <img src="/img/6.PNG"></img>
+        </SwiperSlide>
+        <SwiperSlide>
+          <img src="/img/7.PNG"></img>
+        </SwiperSlide>
+        <SwiperSlide>
+          <img src="/img/8.PNG"></img>
+        </SwiperSlide>
+        <SwiperSlide>
+          <img src="/img/9.PNG"></img>
+        </SwiperSlide>
+        <SwiperSlide>
+          <img src="/img/10.PNG"></img>
+        </SwiperSlide>
+      </Swiper>
     </>
   );
 }
