@@ -33,183 +33,549 @@ body {
   margin: 0;
   padding: 0;
 }
+@media (max-width: 768px) {
+  .swiper {
+    width: 100%;
+    height: 20rem;
+  }
+  .mySwiper {
+    --swiper-navigation-color: #702b3d;
+    --swiper-navigation-size: 15px;
+    --swiper-pagination-color: #702b3d;
+    /* --swiper-pagination-size: 10px; */
+  }
+  .swiper-slide {
+    text-align: center;
+    font-size: 15px;
+    background: #444;
 
-.swiper {
-  width: 100%;
-  height: 700px;
-}
-.mySwiper {
-  --swiper-navigation-color: #702b3d;
-  --swiper-pagination-color: #702b3d;
-}
-.swiper-slide {
-  text-align: center;
-  font-size: 18px;
-  background: #444;
+    /* Center slide text vertically */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .swiper-slide:nth-of-type(2) img {
+    object-position: center;
+  }
+  .swiper-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+    position: relative;
+  }
+  .swiper-slide:nth-of-type(2) p {
+    position: absolute;
+    bottom: 100px;
+    right: 10%;
+    text-align: right;
+    color: white;
+  }
+  .bottom p:nth-of-type(1) {
+    position: absolute;
+    bottom: 100px;
+    right: 10%;
+    text-align: right;
+    color: white;
+    display: none;
+  }
+  .bottom h2:nth-of-type(1) {
+    position: absolute;
+    bottom: 140px;
+    right: 10%;
+    text-align: right;
+    color: white;
+  }
+  .swiper-slide p {
+    position: absolute;
+    bottom: 100px;
+    left: 10%;
+    color: white;
+    display: none;
+  }
+  .swiper-slide:nth-of-type(2) h2 {
+    position: absolute;
+    bottom: 140px;
+    right: 10%;
+    text-align: right;
+    font-size: 17px;
+    color: white;
+  }
+  .swiper-slide h2 {
+    position: absolute;
+    bottom: 140px;
+    left: 10%;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 17px;
+    color: white;
+  }
+  .navbar-brand {
+    font-family: "Bodoni Moda", serif;
+  }
+  .navbar {
+    background-color: #702b3d;
+  }
+  .nav-link {
+    font-family: "Cormorant Garamond", serif;
+  }
+  /*All*/
+  h3 {
+    text-align: center;
+    margin: 20px 0px;
+    font-size: 15px;
+  }
+  .wrap {
+    display: flex;
+    width: 100%;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin: 10px auto;
+  }
+  .wrap li {
+    width: calc((100% - 30px) / 2);
+  }
+  .wrap li img {
+    width: 100%;
+    height: 17rem;
+    object-fit: cover;
+  }
+  .wrap .txt {
+    text-align: center;
+    color: black;
+  }
+  .wrap .txt p {
+    line-height: 20px;
+    font-size: 12px;
+  }
+  .wrap .txt h4 {
+    font-size: 15px;
+    margin-top: 20px;
+  }
+  .wrap .txt p:nth-of-type(2) {
+    text-decoration: line-through;
+  }
+  .wrap .txt p:nth-of-type(3) {
+    font-size: 15px;
+    margin-top: -15px;
+  }
+  .wrap .txt p:nth-of-type(4) {
+    font-size: 12px;
+    color: #333;
+  }
+  /*Detail*/
+  .detail {
+    width: 90%;
+    gap: 50px;
+    margin: 50px auto;
+    padding-bottom: 100px;
+  }
+  .detail img {
+    width: 100%;
+    height: 25rem;
+    object-fit: cover;
+  }
+  .detail .txt {
+    color: black;
+    margin-top: 20px;
+    text-align: right;
+  }
+  .detail h3 {
+    margin-bottom: 20px;
+    text-align: right;
+    font-size: 20px;
+  }
+  .detail h4:nth-of-type(1) {
+    font-size: 14px;
+    text-decoration: line-through;
+  }
+  .detail h4:nth-of-type(2) {
+    font-size: 15px;
+  }
+  .detail p {
+    margin-top: 30px;
+  }
+  .detail p:nth-of-type(1) {
+    margin-top: 20px;
+    /* text-align: right; */
+    font-size: 12px;
+    color: #333;
+  }
+  .search {
+    margin: 50px auto;
+    width: 300px;
+  }
+  input {
+    text-align: center;
+    width: 300px;
+  }
+  .wrap1 {
+    padding-bottom: 100px;
+  }
 
-  /* Center slide text vertically */
-  display: flex;
-  justify-content: center;
-  align-items: center;
+  .txt {
+    margin-top: 20px;
+  }
 }
-.swiper-slide:nth-of-type(2) img {
-  object-position: center;
+@media (min-width: 768px) and (max-width: 1200px) {
+  .swiper {
+    width: 100%;
+    height: 500px;
+  }
+  .mySwiper {
+    --swiper-navigation-color: #702b3d;
+    --swiper-pagination-color: #702b3d;
+  }
+  .swiper-slide {
+    text-align: center;
+    font-size: 15px;
+    background: #444;
+
+    /* Center slide text vertically */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .swiper-slide:nth-of-type(2) img {
+    object-position: center;
+  }
+  .swiper-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+    position: relative;
+  }
+  .swiper-slide:nth-of-type(2) p {
+    position: absolute;
+    bottom: 100px;
+    right: 10%;
+    text-align: right;
+    color: white;
+  }
+  .bottom p:nth-of-type(1) {
+    position: absolute;
+    bottom: 100px;
+    right: 10%;
+    text-align: right;
+    color: white;
+  }
+  .bottom h2:nth-of-type(1) {
+    position: absolute;
+    bottom: 140px;
+    right: 10%;
+    text-align: right;
+    color: white;
+  }
+  .swiper-slide p {
+    position: absolute;
+    bottom: 100px;
+    left: 10%;
+    color: white;
+  }
+  .swiper-slide:nth-of-type(2) h2 {
+    position: absolute;
+    bottom: 140px;
+    right: 10%;
+    text-align: right;
+    font-size: 25px;
+    color: white;
+  }
+  .swiper-slide h2 {
+    position: absolute;
+    bottom: 140px;
+    left: 10%;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 25px;
+    color: white;
+  }
+  .navbar-brand {
+    font-family: "Bodoni Moda", serif;
+  }
+  .navbar {
+    background-color: #702b3d;
+  }
+  .nav-link {
+    font-family: "Cormorant Garamond", serif;
+  }
+  /*All*/
+  h3 {
+    text-align: center;
+    margin: 20px 0px;
+    font-size: 20px;
+  }
+  .wrap {
+    display: flex;
+    width: 100%;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin: 10px auto;
+  }
+  .wrap li {
+    width: calc((100% - 30px) / 3);
+  }
+  .wrap li img {
+    width: 100%;
+    height: 17rem;
+    object-fit: cover;
+  }
+  .wrap .txt {
+    text-align: center;
+    color: black;
+  }
+  .wrap .txt p {
+    line-height: 20px;
+    font-size: 12px;
+  }
+  .wrap .txt h4 {
+    font-size: 15px;
+    margin-top: 20px;
+  }
+  .wrap .txt p:nth-of-type(2) {
+    text-decoration: line-through;
+  }
+  .wrap .txt p:nth-of-type(3) {
+    font-size: 15px;
+    margin-top: -15px;
+  }
+  .wrap .txt p:nth-of-type(4) {
+    font-size: 12px;
+    color: #333;
+  }
+  /*Detail*/
+  .detail {
+    width: 90%;
+    display: flex;
+    gap: 50px;
+    margin: 50px auto;
+    padding-bottom: 100px;
+  }
+  .detail img {
+    width: calc(100% / 2);
+    height: 25rem;
+    object-fit: cover;
+  }
+  .detail .txt {
+    width: calc(100% / 2);
+    color: black;
+    margin-top: -20px;
+  }
+  .detail h3 {
+    margin-bottom: 20px;
+    text-align: left;
+    font-size: 20px;
+  }
+  .detail h4:nth-of-type(1) {
+    font-size: 14px;
+    text-decoration: line-through;
+  }
+  .detail h4:nth-of-type(2) {
+    font-size: 17px;
+  }
+  .detail p {
+    margin-top: 50px;
+  }
+  .detail p:nth-of-type(1) {
+    margin-top: 50px;
+    /* text-align: right; */
+    font-size: 12px;
+    color: #333;
+  }
+  .search {
+    margin: 50px auto;
+    width: 300px;
+  }
+  input {
+    text-align: center;
+    width: 300px;
+  }
+  .wrap1 {
+    padding-bottom: 100px;
+  }
+
+  .txt {
+    margin-top: 20px;
+  }
 }
-.swiper-slide img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: top;
-  position: relative;
-}
-.swiper-slide:nth-of-type(2) p {
-  position: absolute;
-  bottom: 150px;
-  right: 20%;
-  text-align: right;
-  color: white;
-}
-.bottom p:nth-of-type(1) {
-  position: absolute;
-  bottom: 150px;
-  right: 20%;
-  text-align: right;
-  color: white;
-}
-.bottom h2:nth-of-type(1) {
-  position: absolute;
-  bottom: 200px;
-  right: 20%;
-  text-align: right;
-  color: white;
-}
-.swiper-slide p {
-  position: absolute;
-  bottom: 150px;
-  left: 20%;
-  color: white;
-}
-.swiper-slide:nth-of-type(2) h2 {
-  position: absolute;
-  bottom: 200px;
-  right: 20%;
-  text-align: right;
-  font-size: 30px;
-  color: white;
-}
-.swiper-slide h2 {
-  position: absolute;
-  bottom: 200px;
-  left: 20%;
-  font-family: "Cormorant Garamond", serif;
-  font-size: 30px;
-  color: white;
-}
-.navbar-brand {
-  font-family: "Bodoni Moda", serif;
-}
-.navbar {
-  background-color: #702b3d;
-}
-.nav-link {
-  font-family: "Cormorant Garamond", serif;
-}
-/*All*/
-.wrap {
-  display: flex;
-  width: 1200px;
-  gap: 10px;
-  flex-wrap: wrap;
-  margin: 10px auto;
-}
-.wrap li {
-  width: calc((100% - 30px) / 4);
-}
-.wrap li img {
-  width: 100%;
-  height: 300px;
-  object-fit: cover;
-}
-.wrap .txt {
-  text-align: center;
-  color: black;
-}
-.wrap .txt p {
-  line-height: 20px;
-  font-size: 12px;
-}
-.wrap .txt h4 {
-  font-size: 15px;
-  margin-top: 20px;
-}
-.wrap .txt p:nth-of-type(2) {
-  text-decoration: line-through;
-}
-.wrap .txt p:nth-of-type(3) {
-  font-size: 15px;
-  margin-top: -15px;
-}
-.wrap .txt p:nth-of-type(4) {
-  font-size: 12px;
-  color: #333;
-}
-/*Detail*/
-.detail {
-  width: 60%;
-  display: flex;
-  gap: 50px;
-  margin: 100px auto;
-  padding-bottom: 100px;
-}
-.detail img {
-  width: calc(100% / 2);
-  height: 40rem;
-  object-fit: cover;
-}
-.detail .txt {
-  width: calc(100% / 2);
-  color: black;
-  margin-top: 20px;
-}
-.detail h3 {
-  margin-bottom: 20px;
-  text-align: left;
-  font-size: 20px;
-}
-.detail h4:nth-of-type(1) {
-  font-size: 17px;
-  text-decoration: line-through;
-}
-.detail h4:nth-of-type(2) {
-  font-size: 20px;
-}
-.detail p {
-  margin-top: 50px;
-}
-.detail p:nth-of-type(1) {
-  margin-top: 50px;
-  /* text-align: right; */
-  font-size: 12px;
-  color: #333;
-}
-.search {
-  margin: 50px auto;
-  width: 300px;
-}
-input {
-  text-align: center;
-  width: 300px;
-}
-.wrap1 {
-  padding-bottom: 100px;
-}
-h3 {
-  color: black;
-  text-align: center;
-  font-size: 15px;
-  margin: 50px 0px 20px;
-}
-.txt {
-  margin-top: 20px;
+@media (min-width: 1200px) {
+  .swiper {
+    width: 100%;
+    height: 700px;
+  }
+  .mySwiper {
+    --swiper-navigation-color: #702b3d;
+    --swiper-pagination-color: #702b3d;
+  }
+  .swiper-slide {
+    text-align: center;
+    font-size: 18px;
+    background: #444;
+
+    /* Center slide text vertically */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .swiper-slide:nth-of-type(2) img {
+    object-position: center;
+  }
+  .swiper-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+    position: relative;
+  }
+  .swiper-slide:nth-of-type(2) p {
+    position: absolute;
+    bottom: 150px;
+    right: 20%;
+    text-align: right;
+    color: white;
+  }
+  .bottom p:nth-of-type(1) {
+    position: absolute;
+    bottom: 150px;
+    right: 20%;
+    text-align: right;
+    color: white;
+  }
+  .bottom h2:nth-of-type(1) {
+    position: absolute;
+    bottom: 200px;
+    right: 20%;
+    text-align: right;
+    color: white;
+  }
+  .swiper-slide p {
+    position: absolute;
+    bottom: 150px;
+    left: 20%;
+    color: white;
+  }
+  .swiper-slide:nth-of-type(2) h2 {
+    position: absolute;
+    bottom: 200px;
+    right: 20%;
+    text-align: right;
+    font-size: 30px;
+    color: white;
+  }
+  .swiper-slide h2 {
+    position: absolute;
+    bottom: 200px;
+    left: 20%;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 30px;
+    color: white;
+  }
+  .navbar-brand {
+    font-family: "Bodoni Moda", serif;
+  }
+  .navbar {
+    background-color: #702b3d;
+  }
+  .nav-link {
+    font-family: "Cormorant Garamond", serif;
+  }
+  /*All*/
+  .wrap {
+    display: flex;
+    width: 1200px;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 10px auto;
+  }
+  .wrap li {
+    width: calc((100% - 30px) / 4);
+  }
+  .wrap li img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+  }
+  .wrap .txt {
+    text-align: center;
+    color: black;
+  }
+  .wrap .txt p {
+    line-height: 20px;
+    font-size: 12px;
+  }
+  .wrap .txt h4 {
+    font-size: 15px;
+    margin-top: 20px;
+  }
+  .wrap .txt p:nth-of-type(2) {
+    text-decoration: line-through;
+  }
+  .wrap .txt p:nth-of-type(3) {
+    font-size: 15px;
+    margin-top: -15px;
+  }
+  .wrap .txt p:nth-of-type(4) {
+    font-size: 12px;
+    color: #333;
+  }
+  /*Detail*/
+  .detail {
+    width: 60%;
+    display: flex;
+    gap: 50px;
+    margin: 100px auto;
+    padding-bottom: 100px;
+  }
+  .detail img {
+    width: calc(100% / 2);
+    height: 40rem;
+    object-fit: cover;
+  }
+  .detail .txt {
+    width: calc(100% / 2);
+    color: black;
+    margin-top: 20px;
+  }
+  .detail h3 {
+    margin-bottom: 20px;
+    text-align: left;
+    font-size: 20px;
+  }
+  .detail h4:nth-of-type(1) {
+    font-size: 17px;
+    text-decoration: line-through;
+  }
+  .detail h4:nth-of-type(2) {
+    font-size: 20px;
+  }
+  .detail p {
+    margin-top: 50px;
+  }
+  .detail p:nth-of-type(1) {
+    margin-top: 50px;
+    /* text-align: right; */
+    font-size: 12px;
+    color: #333;
+  }
+  .search {
+    margin: 50px auto;
+    width: 300px;
+  }
+  input {
+    text-align: center;
+    width: 300px;
+  }
+  .wrap1 {
+    padding-bottom: 100px;
+  }
+  h3 {
+    color: black;
+    text-align: center;
+    font-size: 15px;
+    margin: 50px 0px 20px;
+  }
+  .txt {
+    margin-top: 20px;
+  }
 }
