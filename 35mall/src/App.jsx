@@ -23,17 +23,17 @@ function App() {
 
   return (
     <>
-      <Navbar bg="dark" data-bs-theme="dark">
+      <Navbar data-bs-theme="dark">
         <Container>
           <Navbar.Brand as={Link} to="/">
-            POP:OFF
+            NUANCE
           </Navbar.Brand>
           <Nav className="me-auto">
             <Nav.Link as={Link} to="/top">
-              상의
+              TOP
             </Nav.Link>
             <Nav.Link as={Link} to="/bottom">
-              하의
+              BOTTOM
             </Nav.Link>
           </Nav>
         </Container>

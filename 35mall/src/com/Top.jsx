@@ -22,16 +22,20 @@ function Top() {
           releaseOnEdges: true,
         }}
       >
-        <SwiperSlide>
-          <img src="/img/upper.avif"></img>
+        <SwiperSlide className="top">
+          <img src="/img/top.png"></img>
+          <h2>TOP YOUR GAME</h2>
+          <p>한 끗 다른 스타일의 시작</p>
         </SwiperSlide>
         <SwiperSlide>
-          <img src="/img/upper1.webp"></img>
-          {/* <h2>심플하지만 확실한 존재감.</h2> */}
+          <img src="/img/top2.png"></img>
+          <h2>IT'S IN THE DETAILS</h2>
+          <p>작은 디테일이 만드는 특별함</p>
         </SwiperSlide>
         <SwiperSlide>
-          <img src="/img/upper2.webp"></img>
-          {/* <h2>감각적인 디테일로 완성하는 나만의 스타일.</h2> */}
+          <img src="/img/top1.png"></img>
+          <h2>BE YOUR OWN MOOD</h2>
+          <p>오늘의 분위기는 내가 정해</p>
         </SwiperSlide>
       </Swiper>
 

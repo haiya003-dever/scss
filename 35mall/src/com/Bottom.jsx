@@ -21,16 +21,20 @@ function Bottom() {
           releaseOnEdges: true,
         }}
       >
-        <SwiperSlide>
-          <img src="/img/pants.png"></img>
+        <SwiperSlide className="bottom">
+          <img src="/img/bottom.png"></img>
+          <h2>FIND YOUR FIT</h2>
+          <p>나에게 가장 잘 어울리는 실루엣</p>
         </SwiperSlide>
         <SwiperSlide>
-          <img src="/img/skirt1.webp"></img>
-          {/* <h2>심플하지만 확실한 존재감.</h2> */}
+          <img src="/img/bottom1.png"></img>
+          <h2>MOVE YOUR WAY</h2>
+          <p>더 자유롭게, 더 나답게</p>
         </SwiperSlide>
         <SwiperSlide>
-          <img src="/img/skirt2.jpg"></img>
-          {/* <h2>감각적인 디테일로 완성하는 나만의 스타일.</h2> */}
+          <img src="/img/bottom2.png"></img>
+          <h2>BEYOND THE BASICS</h2>
+          <p>기본을 넘어 더욱 감각적으로</p>
         </SwiperSlide>
       </Swiper>
 
