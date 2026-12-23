@@ -111,6 +111,9 @@ img {
 .detail p {
   margin-top: 50px;
 }
+.benefit {
+  white-space: pre-line;
+}
 .search {
   margin: 50px auto;
   width: 300px;

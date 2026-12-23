@@ -84,7 +84,7 @@ const data = [
     img: "/img/8.webp",
     title: "Curve scarf blouse",
     content:
-      "은은한 스톤 그레이 컬러와 곡선형 스카프 디테일로 우아한 실루엣을 완성하는 블라우스",
+      "은은한 컬러와 곡선형 스카프 디테일로 우아한 실루엣을 완성하는 블라우스",
     price: `147,000원`,
     sale: `128,600원`,
     shipping: `3000원`,
@@ -96,7 +96,7 @@ const data = [
     img: "/img/9.webp",
     title: "글램 벨벳 7부 티셔츠",
     content:
-      "은은한 광택의 벨벳 소재와 감각적인 그레이 컬러가 어우러진 트렌디한 7부 티셔츠",
+      "은은한 광택의 벨벳 소재와 감각적인 컬러가 어우러진 트렌디한 7부 티셔츠",
     price: `52,000원`,
     sale: `48,600원`,
     shipping: `3000원`,
@@ -108,7 +108,7 @@ const data = [
     img: "/img/10.webp",
     title: "Pdc Uniform Hoodie Magenta",
     content:
-      "비비드한 마젠타 컬러와 여유로운 오버핏으로 힙한 스트릿 무드를 연출하는 후드티",
+      "비비드한 컬러와 여유로운 오버핏으로 힙한 스트릿 무드를 연출하는 후드티",
     price: `69,000원`,
     sale: `48,600원`,
     shipping: `3000원`,
