@@ -207,10 +207,11 @@ body {
     font-size: 12px;
     color: #333;
   }
-  .detail p:nth-of-type(3) {
+  .delivery {
     margin-top: 20px;
+    font-size: 12px;
   }
-  .detail p:nth-of-type(4) {
+  .detail p:nth-of-type(3) {
     margin-top: 50px;
     font-size: 15px;
   }
@@ -232,16 +233,67 @@ body {
   .txt {
     margin-top: 20px;
   }
+  /*옵션*/
+  .option {
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+  }
   .dropdown {
     width: 100px;
-    display: flex;
-    margin: 0px auto;
-
-    margin-bottom: 10px;
+    margin-bottom: 20px;
+  }
+  .dropdown-toggle {
+    background-color: #702b3d;
   }
   .btn {
-    margin: 0px auto;
+    width: 100%;
     font-size: 12px;
+
+    border: none;
+  }
+  /*footer*/
+  footer {
+    width: 97%;
+    margin: 0px auto;
+  }
+  .link {
+    display: flex;
+    gap: 20px;
+    color: #777;
+    /* margin-left: 20px; */
+  }
+  .link li:hover {
+    color: #000;
+  }
+  .information,
+  .contact,
+  .address {
+    font-size: 12px;
+    display: flex;
+    margin-top: -5px;
+    color: #aaa;
+    flex-wrap: wrap;
+  }
+
+  .information li::before,
+  .contact li::before,
+  .address li::before {
+    content: "|";
+    margin: 0px 10px;
+  }
+  .information li:first-child::before,
+  .contact li:first-child::before,
+  .address li:first-child::before {
+    content: "";
+    margin: 0px;
+  }
+  .information {
+    margin-top: 50px;
+  }
+  .address {
+    padding-bottom: 50px;
   }
 }
 @media (min-width: 768px) and (max-width: 1200px) {
@@ -415,10 +467,11 @@ body {
     font-size: 12px;
     color: #333;
   }
-  .detail p:nth-of-type(3) {
+  .delivery {
     margin-top: 20px;
+    font-size: 12px;
   }
-  .detail p:nth-of-type(4) {
+  .detail p:nth-of-type(3) {
     margin-top: 50px;
     font-size: 15px;
   }
@@ -440,13 +493,59 @@ body {
   .txt {
     margin-top: 20px;
   }
+  /*옵션*/
+  .option {
+    display: flex;
+    gap: 100px;
+    margin-top: 50px;
+  }
   .dropdown {
-    width: 50%;
+    width: 100px;
     margin-bottom: 10px;
   }
+  .dropdown-toggle {
+    background-color: #702b3d;
+  }
   .btn {
-    width: 50%;
+    width: 100%;
     font-size: 12px;
+
+    border: none;
+  }
+  /*footer*/
+  .link {
+    display: flex;
+    gap: 20px;
+    color: #777;
+    margin-left: 20px;
+  }
+  .link li:hover {
+    color: #000;
+  }
+  .information,
+  .contact,
+  .address {
+    font-size: 12px;
+    display: flex;
+    margin-top: -15px;
+    color: #aaa;
+  }
+  .information li::before,
+  .contact li::before,
+  .address li::before {
+    content: "|";
+    margin: 0px 10px;
+  }
+  .information li:first-child::before,
+  .contact li:first-child::before,
+  .address li:first-child::before {
+    content: "";
+  }
+  .information {
+    margin-top: 50px;
+  }
+  .address {
+    padding-bottom: 50px;
   }
 }
 @media (min-width: 1200px) {
@@ -620,10 +719,13 @@ body {
     font-size: 12px;
     color: #333;
   }
-  .detail p:nth-of-type(3) {
+  .delivery {
     margin-top: 20px;
+    color: #000;
+    font-size: 12px;
   }
-  .detail p:nth-of-type(4) {
+
+  .detail p:nth-of-type(3) {
     margin-top: 50px;
     font-size: 15px;
   }
@@ -650,12 +752,58 @@ body {
   .txt {
     margin-top: 20px;
   }
+  /*옵션*/
+  .option {
+    display: flex;
+    gap: 100px;
+    margin-top: 50px;
+  }
   .dropdown {
-    width: 50%;
+    width: 100px;
     margin-bottom: 10px;
   }
+  .dropdown-toggle {
+    background-color: #702b3d;
+  }
   .btn {
-    width: 50%;
+    width: 100%;
     font-size: 12px;
+
+    border: none;
+  }
+  /*footer*/
+  .link {
+    display: flex;
+    gap: 20px;
+    color: #777;
+    margin-left: 20px;
+  }
+  .link li:hover {
+    color: #000;
+  }
+  .information,
+  .contact,
+  .address {
+    font-size: 12px;
+    display: flex;
+    margin-top: -15px;
+    color: #aaa;
+  }
+  .information li::before,
+  .contact li::before,
+  .address li::before {
+    content: "|";
+    margin: 0px 10px;
+  }
+  .information li:first-child::before,
+  .contact li:first-child::before,
+  .address li:first-child::before {
+    content: "";
+  }
+  .information {
+    margin-top: 50px;
+  }
+  .address {
+    padding-bottom: 50px;
   }
 }

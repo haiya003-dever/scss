@@ -13,9 +13,6 @@ function Card({ data }) {
               <p>{item.content}</p>
               <p>{item.price}</p>
               <p>{item.sale}</p>
-              <p>
-                <FontAwesomeIcon icon={faTruck} /> {item.shipping}
-              </p>
             </Link>
           </li>
         );

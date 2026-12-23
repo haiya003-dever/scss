@@ -25,50 +25,51 @@ function Detail() {
           <p>{info.membership}</p>
           <p className="benefit">{info.benefit}</p>
 
-          <div>
+          <div className="delivery">
             배송비 <FontAwesomeIcon icon={faTruck} /> {item.shipping}
             <div className="shipping">{info.ship3}</div>
           </div>
 
           <p>{item.content}</p>
-
-          <DropdownButton
-            id="dropdown-size"
-            variant="secondary"
-            size="sm"
-            title="옵션 선택"
-            className="dropdown"
-          >
-            <Dropdown.Item className="btn">S</Dropdown.Item>
-            <Dropdown.Item className="btn">M</Dropdown.Item>
-            <Dropdown.Item className="btn">L</Dropdown.Item>
-          </DropdownButton>
-
-          {item.id == "10" || item.id == "3" ? (
+          <div className="option">
             <DropdownButton
               id="dropdown-size"
-              variant="success"
+              variant="secondary"
               size="sm"
               title="옵션 선택"
-              className="dropdown2"
+              className="dropdown"
             >
-              <Dropdown.Item className="btn">마젠타</Dropdown.Item>
-              <Dropdown.Item className="btn">블랙</Dropdown.Item>
-              <Dropdown.Item className="btn">화이트</Dropdown.Item>
+              <Dropdown.Item className="btn">S</Dropdown.Item>
+              <Dropdown.Item className="btn">M</Dropdown.Item>
+              <Dropdown.Item className="btn">L</Dropdown.Item>
             </DropdownButton>
-          ) : (
-            <DropdownButton
-              id="dropdown-size"
-              variant="success"
-              size="sm"
-              title="옵션 선택"
-              className="dropdown2"
-            >
-              <Dropdown.Item className="btn">블랙</Dropdown.Item>
-              <Dropdown.Item className="btn">화이트</Dropdown.Item>
-              <Dropdown.Item className="btn">그레이</Dropdown.Item>
-            </DropdownButton>
-          )}
+
+            {item.id == "10" || item.id == "3" ? (
+              <DropdownButton
+                id="dropdown-size"
+                variant="secondary"
+                size="sm"
+                title="옵션 선택"
+                className="dropdown2"
+              >
+                <Dropdown.Item className="btn">마젠타</Dropdown.Item>
+                <Dropdown.Item className="btn">블랙</Dropdown.Item>
+                <Dropdown.Item className="btn">화이트</Dropdown.Item>
+              </DropdownButton>
+            ) : (
+              <DropdownButton
+                id="dropdown-size"
+                variant="secondary"
+                size="sm"
+                title="옵션 선택"
+                className="dropdown2"
+              >
+                <Dropdown.Item className="btn">블랙</Dropdown.Item>
+                <Dropdown.Item className="btn">화이트</Dropdown.Item>
+                <Dropdown.Item className="btn">그레이</Dropdown.Item>
+              </DropdownButton>
+            )}
+          </div>
         </div>
       </div>
     </>

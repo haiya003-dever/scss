@@ -56,6 +56,39 @@ function App() {
           <Route path="/detail/:id" element={<Detail />}></Route>
         </Routes>
       </div>
+      <footer>
+        <ul className="link">
+          <li>
+            <Link to="#">Company Info</Link>
+          </li>
+          <li>
+            <Link to="#">Legal</Link>
+          </li>
+          <li>
+            <Link to="#">FAQ</Link>
+          </li>
+          <li>
+            <Link to="#">Instagram</Link>
+          </li>
+        </ul>
+        <ul className="information">
+          <li>상호: 주식회사 뉘앙스</li>
+          <li>대표자(성명): 강은정</li>
+          <li>사업자등록번호: 710-81-01916 </li>
+          <li>통신판매업신고번호: 2020-서울용산-0682</li>
+        </ul>
+        <ul className="contact">
+          <li>Customer Service: 02-6952-4578</li>
+          <li> Mon — Fri 10:00 — 17:00 </li>
+          <li>Closed on Weekends and Holidays</li>
+        </ul>
+        <ul className="address">
+          <li>
+            주소: 서울특별시 용산구 한남대로28가길 28, 제1,2층 제4호(한남동)
+          </li>
+          <li>nuanceofficial@gmail.com</li>
+        </ul>
+      </footer>
     </>
   );
 }
