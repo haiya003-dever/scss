@@ -228,6 +228,32 @@ function App() {
           <img src="/img/10.PNG"></img>
         </SwiperSlide>
       </Swiper>
+      <footer>
+        <ul className="contact">
+          <li>
+            <Link to="#">이용약관</Link>
+          </li>
+          <li>
+            <Link to="#">개인정보처리방침</Link>
+          </li>
+          <li>
+            <Link to="#">위치기반서비스 이용약관</Link>
+          </li>
+          <li>
+            <Link to="#">사업자정보확인</Link>
+          </li>
+        </ul>
+        <ul className="info">
+          <li>대표이사 : 문영주</li>
+          <li>개인정보보호책임자 : 전인복</li>
+          <li>사업자등록번호 : 404-86-01054</li>
+          <li>통신판매업종신고증 : 제 2018-서울중구-0353호</li>
+          <li>대표이메일 : helpmaster@coffeehouse.co.kr</li>
+        </ul>
+        <div className="copyright">
+          Copyright ⓒ 2021 Coffee House Co., LTD. All Rights Reserved.
+        </div>
+      </footer>
     </>
   );
 }
