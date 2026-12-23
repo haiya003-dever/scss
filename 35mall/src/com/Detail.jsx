@@ -32,19 +32,7 @@ function Detail() {
 
           <p>{item.content}</p>
           <div className="option">
-            <DropdownButton
-              id="dropdown-size"
-              variant="secondary"
-              size="sm"
-              title="옵션 선택"
-              className="dropdown"
-            >
-              <Dropdown.Item className="btn">S</Dropdown.Item>
-              <Dropdown.Item className="btn">M</Dropdown.Item>
-              <Dropdown.Item className="btn">L</Dropdown.Item>
-            </DropdownButton>
-
-            {item.id == "10" || item.id == "3" ? (
+            {item.id == "10" || item.id == "3" || item.id == "15" ? (
               <DropdownButton
                 id="dropdown-size"
                 variant="secondary"
@@ -55,6 +43,18 @@ function Detail() {
                 <Dropdown.Item className="btn">마젠타</Dropdown.Item>
                 <Dropdown.Item className="btn">블랙</Dropdown.Item>
                 <Dropdown.Item className="btn">화이트</Dropdown.Item>
+              </DropdownButton>
+            ) : item.id == "11" || item.id == "12" ? (
+              <DropdownButton
+                id="dropdown-size"
+                variant="secondary"
+                size="sm"
+                title="옵션 선택"
+                className="dropdown2"
+              >
+                <Dropdown.Item className="btn">블루</Dropdown.Item>
+                <Dropdown.Item className="btn">그레이</Dropdown.Item>
+                <Dropdown.Item className="btn">블랙</Dropdown.Item>
               </DropdownButton>
             ) : (
               <DropdownButton
@@ -69,6 +69,17 @@ function Detail() {
                 <Dropdown.Item className="btn">그레이</Dropdown.Item>
               </DropdownButton>
             )}
+            <DropdownButton
+              id="dropdown-size"
+              variant="secondary"
+              size="sm"
+              title="옵션 선택"
+              className="dropdown"
+            >
+              <Dropdown.Item className="btn">S</Dropdown.Item>
+              <Dropdown.Item className="btn">M</Dropdown.Item>
+              <Dropdown.Item className="btn">L</Dropdown.Item>
+            </DropdownButton>
           </div>
         </div>
       </div>

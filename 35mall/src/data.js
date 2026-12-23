@@ -120,7 +120,7 @@ const data = [
     img: "/img/11.webp",
     title: "Low Straight Jean",
     content:
-      "깊이 있는 다크 블루 컬러와 세련된 로우라이즈 스트레이트 핏이 돋보이는 데님 팬츠",
+      "깊이 있는 컬러와 세련된 로우라이즈 스트레이트 핏이 돋보이는 데님 팬츠",
     price: `98,000원`,
     sale: `88,600원`,
     shipping: `3000원`,
@@ -144,7 +144,7 @@ const data = [
     img: "/img/13.webp",
     title: "커브드 밴딩 조거 팬츠",
     content:
-      "멜란지 그레이 컬러와 감각적인 커브드 실루엣, 편안한 허리 밴딩이 특징인 조거 팬츠",
+      "차분한 컬러와 감각적인 커브드 실루엣, 편안한 허리 밴딩이 특징인 조거 팬츠",
     price: `89,000원`,
     sale: `58,600원`,
     shipping: `3000원`,
@@ -180,7 +180,7 @@ const data = [
     img: "/img/16.webp",
     title: "Velvet Capri Trousers",
     content:
-      "은은한 광택의 블랙 벨벳과 포근한 기모 안감으로 세련된 무드를 연출하는 카프리 팬츠",
+      "은은한 광택의 벨벳과 포근한 기모 안감으로 세련된 무드를 연출하는 카프리 팬츠",
     price: `108,000원`,
     sale: `88,600원`,
     shipping: `3000원`,
@@ -192,7 +192,7 @@ const data = [
     img: "/img/17.webp",
     title: "Jacquard Flower Maxi Long Skirt",
     content:
-      "섬세한 플라워 자카드 패턴과 우아한 맥시 기장, 슬릿 디테일이 돋보이는 블랙 롱스커트",
+      "섬세한 플라워 자카드 패턴과 우아한 맥시 기장, 슬릿 디테일이 돋보이는 롱스커트",
     price: `104,000원`,
     sale: `88,600원`,
     shipping: `3000원`,
@@ -204,7 +204,7 @@ const data = [
     img: "/img/18.webp",
     title: "Wool Midi Skirt",
     content:
-      "포근한 울 혼방 소재와 차분한 차콜 컬러로 클래식한 분위기를 완성하는 미디 스커트",
+      "포근한 울 혼방 소재와 차분한 컬러로 클래식한 분위기를 완성하는 미디 스커트",
     price: `108,000원`,
     sale: `78,600원`,
     shipping: `3000원`,
@@ -226,9 +226,9 @@ const data = [
   {
     id: 20,
     img: "/img/20.webp",
-    title: "Grey Texture Skirt",
+    title: "Texture Skirt",
     content:
-      "차분한 그레이 컬러와 입체적인 텍스처가 어우러져 단정하고 우아한 분위기를 연출하는 미디 스커트",
+      "차분한 컬러와 입체적인 텍스처가 어우러져 단정하고 우아한 분위기를 연출하는 미디 스커트",
     price: `96,000원`,
     sale: `78,600원`,
     shipping: `3000원`,
