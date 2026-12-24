@@ -5,7 +5,7 @@ import { Routes, Route, Link } from "react-router-dom";
 import All from "./com/All";
 import Top from "./com/Top";
 import Bottom from "./com/Bottom";
-
+import Best from "./com/Best";
 import "./App.css";
 import Detail from "./com/Detail";
 import data from "./data";

@@ -122,7 +122,7 @@ body {
   /*All*/
   h3 {
     text-align: center;
-    margin: 60px 0px;
+    margin: 50px 0px;
     font-size: 15px;
   }
   .wrap {
@@ -131,6 +131,7 @@ body {
     gap: 15px;
     flex-wrap: wrap;
     margin: -30px auto;
+    padding-left: 0px;
   }
   .wrap li {
     width: calc((100% - 15px) / 2);
@@ -162,6 +163,13 @@ body {
   .wrap .txt p:nth-of-type(4) {
     font-size: 12px;
     color: #333;
+  }
+  /*banner*/
+  .banner {
+    margin: 100px auto 50px;
+    width: 100%;
+    height: 5rem;
+    object-fit: cover;
   }
   /*Detail*/
   .detail {
@@ -253,6 +261,133 @@ body {
 
     border: none;
   }
+
+  .number {
+    margin: -10px 0px 20px;
+  }
+  .number strong {
+    text-align: right;
+    display: flex;
+    justify-content: flex-end;
+    font-size: 12px;
+  }
+  .number span {
+    margin: 0px 5px;
+  }
+  .price1 button {
+    width: 22px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    background-color: #fff;
+  }
+  .total {
+    display: flex;
+    justify-content: space-between;
+  }
+  .total strong {
+    font-size: 12px;
+  }
+  .total strong span {
+    font-size: 17px;
+    margin-left: 5px;
+  }
+  .reset {
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    color: #444;
+  }
+  button.reset {
+    border: none;
+  }
+  .buy {
+    display: flex;
+    justify-content: flex-end;
+  }
+  button.buy_btn {
+    width: 100px;
+    margin-top: 20px;
+    background-color: #702b3d;
+    color: white;
+    border: none;
+  }
+  button.buy:hover {
+    background-color: #555;
+  }
+  /*결제*/
+  .wrap2 {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+  }
+  .price1 {
+    width: 60%;
+
+    position: relative;
+    border: 1px solid #ccc;
+    margin-top: 50px;
+    padding: 30px 20px 20px;
+    border-radius: 10px;
+  }
+
+  .price1 .option1 p {
+    margin-top: 0px;
+    text-align: left;
+  }
+  .number {
+    margin: -10px 0px 20px;
+    text-align: left;
+  }
+  .number strong {
+    display: flex;
+    margin-top: 10px;
+    justify-content: flex-end;
+    font-size: 12px;
+  }
+  .number span {
+    margin: 0px 5px;
+  }
+  .price1 button {
+    width: 22px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    background-color: #fff;
+  }
+  .total {
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+  }
+  .total strong {
+    font-size: 12px;
+  }
+  .total strong span {
+    font-size: 17px;
+    margin-left: 5px;
+  }
+  .reset {
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    color: #444;
+  }
+  button.reset {
+    border: none;
+  }
+  .buy {
+    display: flex;
+    justify-content: flex-end;
+  }
+  button.buy_btn {
+    width: 100px;
+    margin-top: 20px;
+    background-color: #702b3d;
+    color: white;
+    border: none;
+  }
+  button.buy:hover {
+    background-color: #555;
+  }
   /*footer*/
   footer {
     width: 97%;
@@ -294,6 +429,29 @@ body {
   }
   .address {
     padding-bottom: 50px;
+  }
+  /*Best*/
+  .menu button.active {
+    background-color: #fff;
+    border: 1px solid #702b3d;
+    color: #702b3d;
+  }
+  .menu {
+    margin-bottom: 50px;
+    display: flex;
+    gap: 5px;
+    justify-content: center;
+  }
+  .menu button {
+    border: 1px solid #702b3d;
+    width: 70px;
+    background-color: #702b3d;
+    color: white;
+  }
+  .menu button:hover {
+    background-color: #fff;
+    border: 1px solid #702b3d;
+    color: #702b3d;
   }
 }
 @media (min-width: 768px) and (max-width: 1200px) {
@@ -390,6 +548,7 @@ body {
     gap: 15px;
     flex-wrap: wrap;
     margin: 10px auto;
+    padding-left: 0px;
   }
   .wrap li {
     width: calc((100% - 30px) / 3);
@@ -421,6 +580,13 @@ body {
   .wrap .txt p:nth-of-type(4) {
     font-size: 12px;
     color: #333;
+  }
+  /*banner*/
+  .banner {
+    margin: 50px auto;
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
   }
   /*Detail*/
   .detail {
@@ -512,6 +678,74 @@ body {
 
     border: none;
   }
+
+  /*결제*/
+  .price1 {
+    width: 300px;
+    position: relative;
+    border: 1px solid #ccc;
+    margin-top: 50px;
+    display: block;
+    padding: 20px;
+    border-radius: 10px;
+  }
+
+  .price1 .option1 p {
+    margin-top: 0px;
+  }
+  .number {
+    margin: -10px 0px 20px;
+  }
+  .number strong {
+    text-align: right;
+    display: flex;
+    justify-content: flex-end;
+    font-size: 12px;
+  }
+  .number span {
+    margin: 0px 5px;
+  }
+  .price1 button {
+    width: 22px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    background-color: #fff;
+  }
+  .total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .total strong {
+    font-size: 12px;
+  }
+  .total strong span {
+    font-size: 17px;
+    margin-left: 5px;
+  }
+  .reset {
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    color: #444;
+  }
+  button.reset {
+    border: none;
+  }
+  .buy {
+    display: flex;
+    justify-content: flex-end;
+  }
+  button.buy_btn {
+    width: 100px;
+    margin-top: 20px;
+    background-color: #702b3d;
+    color: white;
+    border: none;
+  }
+  button.buy:hover {
+    background-color: #555;
+  }
   /*footer*/
   .link {
     display: flex;
@@ -546,6 +780,28 @@ body {
   }
   .address {
     padding-bottom: 50px;
+  }
+  /*Best*/
+  .menu button.active {
+    background-color: #fff;
+    border: 1px solid #702b3d;
+    color: #702b3d;
+  }
+  .menu {
+    display: flex;
+    gap: 5px;
+    justify-content: center;
+  }
+  .menu button {
+    border: 1px solid #702b3d;
+    width: 70px;
+    background-color: #702b3d;
+    color: white;
+  }
+  .menu button:hover {
+    background-color: #fff;
+    border: 1px solid #702b3d;
+    color: #702b3d;
   }
 }
 @media (min-width: 1200px) {
@@ -642,6 +898,7 @@ body {
     gap: 10px;
     flex-wrap: wrap;
     margin: 0px auto;
+    padding-left: 0px;
   }
   .wrap li {
     width: calc((100% - 30px) / 4);
@@ -674,6 +931,14 @@ body {
     font-size: 12px;
     color: #333;
   }
+  /*banner*/
+  .banner {
+    margin: 50px auto;
+    width: 1200px;
+    height: 250px;
+    display: flex;
+    object-fit: cover;
+  }
   /*Detail*/
   .detail {
     width: 60%;
@@ -690,7 +955,7 @@ body {
   .detail .txt {
     width: calc(100% / 2);
     color: black;
-    margin-top: 20px;
+    margin-top: -50px;
   }
   .detail h3 {
     margin-bottom: 20px;
@@ -771,6 +1036,74 @@ body {
 
     border: none;
   }
+  /*결제*/
+  .price1 {
+    width: 300px;
+
+    position: relative;
+    border: 1px solid #ccc;
+    margin-top: 50px;
+    display: block;
+    padding: 20px;
+    border-radius: 10px;
+  }
+
+  .price1 .option1 p {
+    margin-top: 00px;
+  }
+  .number {
+    margin: -10px 0px 20px;
+  }
+  .number strong {
+    text-align: right;
+    display: flex;
+    justify-content: flex-end;
+    font-size: 12px;
+  }
+  .number span {
+    margin: 0px 5px;
+  }
+  .price1 button {
+    width: 22px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    background-color: #fff;
+  }
+  .total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .total strong {
+    font-size: 12px;
+  }
+  .total strong span {
+    font-size: 17px;
+    margin-left: 5px;
+  }
+  .reset {
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    color: #444;
+  }
+  button.reset {
+    border: none;
+  }
+  .buy {
+    display: flex;
+    justify-content: flex-end;
+  }
+  button.buy_btn {
+    width: 100px;
+    margin-top: 20px;
+    background-color: #702b3d;
+    color: white;
+    border: none;
+  }
+  button.buy:hover {
+    background-color: #555;
+  }
   /*footer*/
   .link {
     display: flex;
@@ -805,5 +1138,27 @@ body {
   }
   .address {
     padding-bottom: 50px;
+  }
+  /*Best*/
+  .menu button.active {
+    background-color: #fff;
+    border: 1px solid #702b3d;
+    color: #702b3d;
+  }
+  .menu {
+    display: flex;
+    gap: 5px;
+    justify-content: center;
+  }
+  .menu button {
+    border: 1px solid #702b3d;
+    width: 70px;
+    background-color: #702b3d;
+    color: white;
+  }
+  .menu button:hover {
+    background-color: #fff;
+    border: 1px solid #702b3d;
+    color: #702b3d;
   }
 }

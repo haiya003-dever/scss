@@ -3,6 +3,7 @@ import React, { useRef, useState } from "react";
 // Import Swiper React components
 import { Swiper, SwiperSlide } from "swiper/react";
 import Card from "./Card";
+import Best from "./Best";
 import "swiper/css";
 import "swiper/css/pagination";
 import "swiper/css/navigation";
@@ -10,6 +11,13 @@ import "../App.css";
 import { Autoplay, Pagination, Navigation } from "swiper/modules";
 
 function All() {
+  const banner = ["/img/banner.png", "/img/banner1.png", "/img/banner2.png"];
+
+  const total = banner.length;
+  const random = Math.floor(Math.random() * total);
+
+  // const [randomBanner] = useState(banner[random]);
+
   return (
     <>
       <Swiper
@@ -44,6 +52,8 @@ function All() {
           <p>당신만의 분위기</p>
         </SwiperSlide>
       </Swiper>
+      <Best />
+      <img className="banner" src={banner[random]} alt="배너이미지"></img>
       <h3>전체상품</h3>
       <ul className="wrap">
         <Card data={data} />
