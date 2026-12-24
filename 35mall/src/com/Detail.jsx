@@ -12,6 +12,7 @@ function Detail() {
   const [color, setColor] = useState("색상선택");
   const [size, setSize] = useState("사이즈선택");
   const [qty, setQty] = useState(1);
+  const [dis, setDis] = useState(false);
 
   const { id } = useParams();
   const item = data.find((item) => {
@@ -49,6 +50,8 @@ function Detail() {
                 className="dropdown2"
                 onSelect={(value) => {
                   setColor(value);
+                  setDis(true);
+                  setQty(1);
                 }}
               >
                 <Dropdown.Item className="btn" eventKey="마젠타">
@@ -70,6 +73,8 @@ function Detail() {
                 className="dropdown2"
                 onSelect={(value) => {
                   setColor(value);
+                  setDis(true);
+                  setQty(1);
                 }}
               >
                 <Dropdown.Item className="btn" eventKey="블루">
@@ -91,6 +96,8 @@ function Detail() {
                 className="dropdown2"
                 onSelect={(value) => {
                   setColor(value);
+                  setDis(true);
+                  setQty(1);
                 }}
               >
                 <Dropdown.Item className="btn" eventKey="블랙">
@@ -112,6 +119,8 @@ function Detail() {
               className="dropdown"
               onSelect={(value) => {
                 setSize(value);
+                setDis(true);
+                setQty(1);
               }}
             >
               <Dropdown.Item className="btn" eventKey="S">
@@ -125,7 +134,7 @@ function Detail() {
               </Dropdown.Item>
             </DropdownButton>
           </div>
-          <div className="wrap2">
+          <div className={dis ? "wrap2 on" : "wrap2"}>
             <div className="price1">
               <div className="option1">
                 <p>
@@ -165,6 +174,7 @@ function Detail() {
                   setQty(0);
                   setColor("색상선택");
                   setSize("사이즈선택");
+                  setDis(false);
                 }}
               >
                 X

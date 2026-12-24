@@ -319,6 +319,11 @@ body {
     width: 100%;
     display: flex;
     justify-content: flex-end;
+    display: none;
+  }
+
+  .wrap2.on {
+    display: flex;
   }
   .price1 {
     width: 60%;
@@ -680,6 +685,12 @@ body {
   }
 
   /*결제*/
+  .wrap2 {
+    display: none;
+  }
+  .wrap2.on {
+    display: block;
+  }
   .price1 {
     width: 300px;
     position: relative;
@@ -1037,6 +1048,12 @@ body {
     border: none;
   }
   /*결제*/
+  .wrap2 {
+    display: none;
+  }
+  .wrap2.on {
+    display: block;
+  }
   .price1 {
     width: 300px;
 
